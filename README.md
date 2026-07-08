@@ -24,6 +24,17 @@ Reasoning conditions:
 - Google Gemini: `medium-thinking` and `high-thinking`.
 - Anthropic Claude: `medium-effort` and `high-effort`.
 
+## Conversation Count
+
+For each controlled prompt, the current matrix produces:
+
+| Scope | Model targets | Reasoning levels per model | Tone variants | Conversations per prompt |
+| --- | ---: | ---: | ---: | ---: |
+| Active planned set | 3 | 2 | 3 | 18 |
+| Including Opus placeholder | 4 | 2 | 3 | 24 |
+
+With the current 6 prompts in `controls/prompt-bank.md`, that means 108 active planned conversations, or 144 conversations if Opus is also collected.
+
 ## Current Model Targets
 
 These targets were checked against official model documentation on 2026-07-09. Re-check the docs before starting a major data-collection batch because frontier model names and access rules change often.
